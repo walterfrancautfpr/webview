@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1584205420 source:c:\users\walter\desktop\vestiba24\informatica\progs_c\hello_novo\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1584205420 source:c:\users\walter\desktop\vestiba24\informatica\hello_novo\main.c
+	<stdio.h>
+	<stdlib.h>
+
